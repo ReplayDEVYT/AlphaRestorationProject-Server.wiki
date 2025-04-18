@@ -1,1 +1,1 @@
-arp wiki (replace)
+Written, developed, and tested by MissinginAction/mizmii.
