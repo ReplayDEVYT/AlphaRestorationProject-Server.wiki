@@ -6,3 +6,20 @@ This page goes through all of the important classes in the EFT alpha assembly, e
 These classes return player movement states. This is where sprinting is fixed, basically (specifically in GClass595 under GetNewState())
 ### GClass600+
 (Most) of these classes handle the actual code for player movement states. Thankfully, the code generously lists every single stance and their accompanied GClass.
+### GClass618
+Handles position for player movement, simple as that. Literally has functions like UpdateRotationAndPosition(dt)
+# Game
+## EFTHardSettings
+This one gets it's own special category. <b>Literally handles all of the in-game variables hidden from the player</b>
+
+Yeah, no joke. It's all organized too.
+
+![image](https://github.com/user-attachments/assets/4fcafeb6-22aa-45af-af31-5dd0afbe7580)
+
+## Shaders
+A lot of the shaders in the game are completely visible in dnspy for some reason.
+
+# AI
+## Behavior
+### GClass95
+This is the magic behind ARP's code changes. Holds all of the AI difficulty settings, wow! Very small and easy changes only.
