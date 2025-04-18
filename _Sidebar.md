@@ -1,1 +1,1 @@
-Beware, the decompiled code may be much scarier than the game itself!
+Beware, the decompiled code is much scarier than the game itself!
