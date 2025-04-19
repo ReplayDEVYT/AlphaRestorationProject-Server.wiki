@@ -8,6 +8,9 @@ These classes return player movement states. This is where sprinting is fixed, b
 (Most) of these classes handle the actual code for player movement states. Thankfully, the code generously lists every single stance and their accompanied GClass.
 ### GClass618
 Handles position for player movement, simple as that. Literally has functions like UpdateRotationAndPosition(dt)
+## Inventory
+### GClass432
+Handles player inventory side.
 # Game
 ## EFTHardSettings
 This one gets it's own special category. <b>Literally handles all of the in-game variables hidden from the player</b>
