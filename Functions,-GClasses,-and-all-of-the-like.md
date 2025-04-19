@@ -19,7 +19,11 @@ Yeah, no joke. It's all organized too.
 ## Shaders
 A lot of the shaders in the game are completely visible in dnspy for some reason.
 
+## Core
+### GClass141
+Handles bundles and bundle loading. Mostly for encrypted assets and scene directories.
+
 # AI
 ## Behavior
 ### GClass95
-This is the magic behind ARP's code changes. Holds all of the AI difficulty settings, wow! Very small and easy changes only.
+This is the magic behind ARP's AI changes. Holds all of the difficulty settings, wow! Very easy changes only.
