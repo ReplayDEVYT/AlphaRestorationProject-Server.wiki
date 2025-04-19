@@ -22,6 +22,8 @@ A lot of the shaders in the game are completely visible in dnspy for some reason
 ## Core
 ### GClass141
 Handles bundles and bundle loading. Mostly for encrypted assets and scene directories.
+### GClass700
+I literally could not tell you what this does. Most important thing is DisabledForNow which enables unused features.
 
 # AI
 ## Behavior
